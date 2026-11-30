@@ -1,13 +1,12 @@
 # Dataset summary
 
-- Unique merged capcodes: **17179**
-- Records with field conflicts: **1534**
+- Unique merged capcodes: **16934**
+- Records with field conflicts: **601**
 - Exact duplicate capcodes within a source: **11**
-- Conflicting duplicate capcodes within a source: **46**
+- Conflicting duplicate capcodes within a source: **20**
 - Abbreviations: **1236**
 
 ## Source record counts
 
 - `bommel`: 9647
-- `capcodes_eu`: 9598
-- `tomzulu`: 11767
+- `tomzulu`: 11775
